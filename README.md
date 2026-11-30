@@ -115,6 +115,14 @@ Voir [CONTRIBUTING.md](#) pour conventions.
 - **App principale**: [recos-antibioprophylaxie-SFAR](https://github.com/tomboulier/recos-antibioprophylaxie-SFAR)
 - **Déploiement app**: https://recos-antibioprophylaxie-sfar.onrender.com
 
+## Citer ce travail
+
+Ce travail a été présenté en communication orale au congrès de la SFAR 2026 :
+
+> Boulier T. Évaluation comparative de l'adhérence des grands modèles de langage aux recommandations formalisées d'experts de la SFAR sur l'antibioprophylaxie en chirurgie et médecine interventionnelle : une méthode de test standardisée. Communication orale (résumé n° 405). SFAR Le Congrès 2026, Paris, 16 septembre 2026.
+
+Les métadonnées de citation sont dans [CITATION.cff](CITATION.cff) : le bouton « Cite this repository » de GitHub en donne les formats APA et BibTeX. Chaque version publiée est archivée sur Zenodo avec un DOI, à citer pour désigner la version précise du code et des données utilisée.
+
 ## License
 
 Voir LICENSE du repo principal (hérité).

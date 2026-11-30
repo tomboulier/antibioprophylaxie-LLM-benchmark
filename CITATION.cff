@@ -1,0 +1,56 @@
+# Métadonnées de citation du dépôt (format Citation File Format, https://citation-file-format.github.io).
+# GitHub s'en sert pour le bouton « Cite this repository » ; Zenodo les reprend
+# pour décrire chaque version archivée et lui attribuer un DOI.
+cff-version: 1.2.0
+message: >-
+  Si vous utilisez ce jeu de test ou ce code, merci de citer la communication
+  présentée au congrès de la SFAR 2026 (référence préférée ci-dessous) et, le cas
+  échéant, la version du logiciel utilisée.
+type: software
+title: "antibioprophylaxie-LLM-benchmark : évaluation des grands modèles de langage sur les RFE SFAR d'antibioprophylaxie"
+abstract: >-
+  Cadre d'évaluation ouvert et reproductible qui mesure la fiabilité de grands
+  modèles de langage (LLM) sur les recommandations formalisées d'experts (RFE) de
+  la SFAR sur l'antibioprophylaxie en chirurgie et médecine interventionnelle
+  (version 2.0 du 22 mai 2024), à partir d'un jeu de questions standardisées et
+  d'une correction automatique.
+authors:
+  - family-names: Boulier
+    given-names: Thomas
+    orcid: "https://orcid.org/0009-0005-8052-8036"
+    affiliation: "Pôle anesthésie-réanimation, CHU Grenoble Alpes ; laboratoire TIMC, Université Grenoble Alpes"
+repository-code: "https://github.com/tomboulier/antibioprophylaxie-LLM-benchmark"
+license: MIT
+keywords:
+  - grands modèles de langage
+  - large language models
+  - benchmark
+  - antibioprophylaxie
+  - anesthésie-réanimation
+  - SFAR
+  - recommandations formalisées d'experts
+preferred-citation:
+  type: conference-paper
+  title: >-
+    Évaluation comparative de l'adhérence des grands modèles de langage aux
+    recommandations formalisées d'experts de la SFAR sur l'antibioprophylaxie en
+    chirurgie et médecine interventionnelle : une méthode de test standardisée
+  authors:
+    - family-names: Boulier
+      given-names: Thomas
+      orcid: "https://orcid.org/0009-0005-8052-8036"
+      affiliation: "Pôle anesthésie-réanimation, CHU Grenoble Alpes"
+  collection-title: "SFAR Le Congrès 2026"
+  conference:
+    name: "SFAR Le Congrès 2026, congrès national d'anesthésie et de réanimation de la Société française d'anesthésie et de réanimation"
+    city: Paris
+    country: FR
+    date-start: 2026-09-16
+    date-end: 2026-09-18
+  year: 2026
+  month: 9
+  languages:
+    - fr
+  notes: >-
+    Communication orale, résumé n° 405, session « Vers la transformation
+    numérique », 16 septembre 2026, Palais des Congrès de Paris.
